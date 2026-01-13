@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>VoiceApp 操作説明書</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        h2 {
+            color: #555;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 5px;
+        }
+
+        pre {
+            background-color: #f4f4f4;
+            padding: 10px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>VoiceApp 操作説明書なのじゃ</h1>
+
+    <h2>概要</h2>
+    <p>自分の声を録音し、その場ですぐに確認できるシンプルなWebアプリケーションなのじゃ。</p>
+
+    <h2>起動方法</h2>
+    <p>ターミナルで以下のコマンドを入力するのじゃ：</p>
+    <pre><code>streamlit run app.py</code></pre>
+
+    <h2>使い方</h2>
+    <h3>1. 録音する</h3>
+    <p>画面に表示されるマイクのアイコン、または「録音を開始するにはクリックするのじゃ」というエリアをクリックして、マイクに向かって話すのじゃ。</p>
+
+    <h3>2. 再生して確認する</h3>
+    <p>録音が完了すると、画面下部に再生プレイヤーが表示されるのじゃ。</p>
+    <ul>
+        <li><strong>音量調整</strong>: スライダーを動かして、音量を0%〜400%の間で調整できるのじゃ。</li>
+        <li><strong>再生</strong>: 再生ボタン（▶）を押すと、調整された音量で自分の声が再生されるのじゃ。</li>
+    </ul>
+
+    <h2>トラブルシューティング</h2>
+    <ul>
+        <li><strong>マイクが反応しない場合</strong>: ブラウザのマイク使用許可設定を確認するのじゃ。</li>
+        <li><strong>エラーが表示される場合</strong>: 開発者にエラー内容を報告してほしいのじゃ。</li>
+    </ul>
+</body>
+
+</html>
